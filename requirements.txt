@@ -1,0 +1,43 @@
+# FastAPI and web server dependencies
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Computer Vision and Image Processing
+opencv-python
+Pillow
+numpy
+
+# YOLO and Deep Learning
+ultralytics
+torch
+torchvision
+
+# Alternative YOLO implementations (if needed)
+# yolov5
+# yolov8
+
+# Image processing and utilities
+scikit-image
+matplotlib
+
+# Data handling
+pandas
+requests
+
+# PDF Generation
+reportlab
+fpdf2
+
+# Development and testing
+pytest
+pytest-asyncio
+
+# Optional: For better performance
+# onnx
+# onnxruntime
+
+# Optional: For GPU support (uncomment if you have CUDA)
+# torch
+# torchvision
+# --extra-index-url https://download.pytorch.org/whl/cu118
